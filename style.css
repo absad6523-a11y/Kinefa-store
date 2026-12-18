@@ -1,0 +1,21 @@
+
+:root{--rose:#e8c3c8;--rose-dark:#a76573;--brown:#593c35;--cream:#fffaf8;--ink:#342724}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:#fff;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #f0e3df}
+.brand{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:1px;color:var(--brown);text-decoration:none}
+nav{display:flex;gap:15px;flex-wrap:wrap}nav a{color:var(--brown);text-decoration:none;font-size:14px}
+.hero{padding:58px 7%;background:linear-gradient(120deg,#f3dadd,#fffaf8 65%,#ead5cc);text-align:center}
+.hero h1{font: bold clamp(34px,6vw,56px) Georgia,serif;color:var(--brown);margin:0 0 12px}
+.hero p{font-size:17px;line-height:1.6;max-width:650px;margin:0 auto 22px}
+main{max-width:1100px;margin:36px auto;padding:0 20px}.section-title{text-align:center;color:var(--brown);font: bold 30px Georgia,serif;margin-bottom:8px}
+.sub{text-align:center;color:#806d66;margin:0 0 28px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.card{background:white;border:1px solid #f0e3df;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #593c3510}
+.card img{width:100%;height:300px;object-fit:cover;display:block;background:#f4eeeb}
+.info{padding:17px}.info h3{margin:0 0 8px;color:var(--brown);font: bold 21px Georgia,serif}
+.price{font-weight:bold;color:var(--rose-dark);font-size:20px;margin:8px 0 14px}
+.btn{display:inline-block;background:var(--brown);color:white;padding:12px 17px;border-radius:25px;text-decoration:none;font-weight:bold}
+.btn:hover{background:var(--rose-dark)}.note{background:#fff;padding:22px;border-radius:14px;border:1px solid #f0e3df;line-height:1.7}
+footer{margin-top:55px;background:var(--brown);color:#fff;padding:25px 6%;text-align:center;line-height:1.8}
+footer a{color:#fff}.muted{color:#806d66;font-size:14px}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:42px 6%}.card img{height:280px}}
